@@ -1,0 +1,16 @@
+title: Ishitwa Viranchi
+description: Machine learning, search relevance, and first-principles explorations of mathematical foundations in AI.
+url: "https://ishitwaviranchi.github.io"
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+
+permalink: /blog/:title/
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
