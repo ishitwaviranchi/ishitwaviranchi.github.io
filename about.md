@@ -4,11 +4,11 @@ title: About
 ---
 <div class="about">
 
-<h1>About</h1>
-
 <img src="/assets/images/profile.jpg" alt="Ishitwa Viranchi" class="profile-photo">
 
-<p>Hi, I'm Ishitwa Viranchi. I'm a Data Scientist with 6 years of experience building models for customer interactions and working with large-scale data engineering pipelines. I hold a B.Tech in Mining Engineering from the Indian Institute of Technology Dhanbad, where my coursework focused on Mathematics and Operations Research.</p>
+<h1>Ishitwa Viranchi</h1>
+
+<p>I'm a Data Scientist with 6 years of experience building models for customer interactions and working with large-scale data engineering pipelines. I hold a B.Tech in Mining Engineering from the Indian Institute of Technology Dhanbad, where my coursework focused on Mathematics and Operations Research.</p>
 
 <p>My work spans search relevance, recommendation systems, LLM-based evaluation, and autonomous UI agents. I enjoy writing about the mathematical foundations that underpin machine learning — starting from first principles and building up to the deep insights that make these systems work.</p>
 

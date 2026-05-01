@@ -158,9 +158,10 @@ main {
 .about p { margin-bottom: 1rem; }
 
 .profile-photo {
-  width: 200px;
-  border-radius: 6px;
-  margin-bottom: 1.5rem;
+  width: 120px;
+  border-radius: 50%;
+  float: left;
+  margin: 0.25rem 1.5rem 1rem 0;
 }
 
 /* MathJax overrides */

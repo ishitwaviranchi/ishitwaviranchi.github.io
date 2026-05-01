@@ -9,6 +9,8 @@ kramdown:
 
 permalink: /blog/:title/
 
+future: true
+
 exclude:
   - README.md
   - LICENSE

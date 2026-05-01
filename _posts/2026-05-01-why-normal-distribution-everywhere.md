@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Why Do We Keep Seeing the Normal Distribution Everywhere?"
-date: 2026-05-02
+date: 2026-05-01
 ---
 
 If you've spent any time with data, you've seen it — the bell curve. Heights of people, measurement errors in physics experiments, stock returns over short intervals, pixel noise in images, test scores in a classroom. The Gaussian distribution shows up so reliably that it almost feels like a law of nature.
